@@ -2316,6 +2316,8 @@ def update_room_status_on_checkout_submit(doc, method):
     try:
         from havano_hotel_management.havano_hotel_management_system.doctype.room.room import update_room_fields
 
+import utils.transport
+import utils.session
         # List of rooms: main + other guests
         rooms_to_update = []
 
